@@ -1,0 +1,12 @@
+<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CYD startscherm installeren</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10.0.1/dist/web/install-button.js?module"></script>
+<style>body{font:16px system-ui;max-width:640px;margin:2rem auto;padding:0 1rem;line-height:1.5}h1{font-size:1.4rem}.box{border:1px solid #ccc;border-radius:12px;padding:1rem;margin:1rem 0}</style></head><body>
+<h1>Startscherm installeren op je ESP32 (CYD 2,8 inch)</h1>
+<p>Gebruik <b>Chrome</b> of <b>Edge</b> op je Mac (Safari kan dit niet). Sluit het bord met een USB-datakabel aan en kies hieronder een variant. Wordt het scherm wit, zwart of zijn de kleuren raar, probeer dan de andere variant.</p>
+<div class="box"><b>Variant A: ILI9341-scherm</b> (probeer deze eerst)<br><br>
+<esp-web-install-button manifest="cyd/manifest.json"></esp-web-install-button></div>
+<div class="box"><b>Variant B: ST7789-scherm</b><br><br>
+<esp-web-install-button manifest="cyd_st7789/manifest.json"></esp-web-install-button></div>
+<p>Tijdens het installeren wordt het bord gewist en opnieuw beschreven. Houd bij problemen de BOOT-knop ingedrukt en klik dan op Install.</p>
+</body></html>
